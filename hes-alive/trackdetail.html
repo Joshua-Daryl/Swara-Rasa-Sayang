@@ -253,12 +253,43 @@
 
         @media (max-width: 600px) {
 
-            body.track-detail-page .track-detail-nav { padding: 1.1rem 1rem !important; }
+            body.track-detail-page .track-detail-nav { padding: 1rem 1rem !important; }
 
-            body.track-detail-page .track-detail-nav a { font-size: .76rem; letter-spacing: .09em !important; }
+            body.track-detail-page .track-detail-nav a { font-size: .78rem; letter-spacing: .09em !important; }
 
-            body.track-detail-page .track-detail-box { padding: 1.1rem; border-radius: 15px; }
-body.track-detail-page .track-box { padding: .85rem .75rem; }
+            body.track-detail-page .track-detail-section { padding: 1.1rem .85rem 3rem !important; }
+
+            body.track-detail-page .track-sidebar { max-height: 230px; padding: .5rem; -webkit-overflow-scrolling: touch; }
+
+            body.track-detail-page .track-detail-box { padding: 1.15rem 1rem; border-radius: 15px; }
+
+            body.track-detail-page .track-detail-box h2 { font-size: clamp(1.6rem, 7vw, 2.2rem); overflow-wrap: anywhere; }
+
+            body.track-detail-page .track-box { padding: .8rem .75rem; min-height: 44px; }
+
+            body.track-detail-page .track-gallery {
+                display: flex;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                -webkit-overflow-scrolling: touch;
+                height: 220px;
+                gap: 10px;
+                margin-bottom: 1.4rem;
+                padding-bottom: 6px;
+            }
+
+            body.track-detail-page .gallery-item {
+                flex: 0 0 82%;
+                scroll-snap-align: center;
+            }
+
+            body.track-detail-page .gallery-item img {
+                filter: brightness(1) saturate(1);
+            }
+
+            body.track-detail-page .gallery-item:hover {
+                flex: 0 0 82%;
+            }
 
         }
 
