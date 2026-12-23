@@ -8,3 +8,5 @@ Thumbs.db
 .git/
 .continue/
 scratch/
+# Video berukuran >100 MB (ditolak oleh batas GitHub; upload ke YouTube atau kompres dulu)
+assets/tuhan-yesus-baik/*.mp4
