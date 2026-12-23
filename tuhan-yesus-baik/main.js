@@ -45,8 +45,8 @@
     revealEls.forEach((el) => el.classList.add("in-view"));
   }
 
-  /* Release countdown: 24 Desember 2026 00:00 WIB */
-  const releaseDate = new Date("2026-12-24T00:00:00+07:00").getTime();
+  /* Release countdown: 24 Desember 2026 12:00 WIB */
+  const releaseDate = new Date("2026-12-24T12:00:00+07:00").getTime();
   const labelEl = document.getElementById("releaseLabel");
   const countdownEl = document.getElementById("countdown");
   const dEl = document.getElementById("cdDays");
