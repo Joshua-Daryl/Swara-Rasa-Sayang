@@ -861,3 +861,50 @@ nav.scrolled { background: rgba(1, 7, 54, .96); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* ==========================================================
+   RESURRECTION DAWN BACKGROUND — original blue palette kept
+   ========================================================== */
+body {
+  position: relative;
+  isolation: isolate;
+  background-color: #010736;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(1, 7, 38, .76) 0%, rgba(1, 7, 38, .88) 42%, rgba(1, 7, 38, .96) 100%),
+    linear-gradient(90deg, rgba(1, 7, 38, .50), rgba(1, 7, 38, .08) 55%, rgba(1, 7, 38, .20)),
+    url("assets/resurrection-dawn.png") center 28% / cover no-repeat;
+  opacity: .82;
+}
+.hero-bg {
+  background: linear-gradient(180deg, rgba(1,7,54,.18), rgba(1,7,54,.72));
+}
+.hero-img-wrap { filter: drop-shadow(0 24px 70px rgba(0,0,0,.42)); }
+.hero-img-glow {
+  background: radial-gradient(ellipse, rgba(212,175,55,.16), transparent 68%);
+}
+.about, .process, .tracks {
+  position: relative;
+}
+.section-header { position: relative; }
+@media (max-width: 768px) {
+  body::before {
+    background-position: 61% center;
+    opacity: .68;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
